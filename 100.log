@@ -1,0 +1,35 @@
+12-29 21:00:01.046 19860 19860 I EditorBench: draft=100
+12-29 21:00:02.030 19860 19860 I EditorBench: before request=1 returned=1
+12-29 21:00:03.145 19860 19860 I EditorBench: commit cursor=95 length=1
+12-29 21:00:03.158 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:03.311 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:03.542 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:03.543 19860 19860 I EditorBench: before request=2 returned=2
+12-29 21:00:03.545 19860 19860 I EditorBench: extract offset=0 selection=96 returned=101
+12-29 21:00:03.546 19860 19860 I EditorBench: commit cursor=96 length=1
+12-29 21:00:03.547 19860 19860 I EditorBench: extract offset=0 selection=97 returned=102
+12-29 21:00:03.555 19860 19860 I EditorBench: before request=2 returned=2
+12-29 21:00:04.747 19860 19860 I EditorBench: commit cursor=97 length=1
+12-29 21:00:04.751 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:04.906 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:05.140 19860 19860 I EditorBench: before request=1 returned=1
+12-29 21:00:05.145 19860 19860 I EditorBench: commit cursor=97 length=9
+12-29 21:00:05.154 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:06.365 19860 19860 I EditorBench: commit cursor=106 length=1
+12-29 21:00:06.369 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:06.524 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:06.766 19860 19860 I EditorBench: before request=1 returned=1
+12-29 21:00:06.771 19860 19860 I EditorBench: commit cursor=106 length=2
+12-29 21:00:06.776 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:07.975 19860 19860 I EditorBench: commit cursor=108 length=1
+12-29 21:00:07.978 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:08.134 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:08.349 19860 19860 I EditorBench: before request=1 returned=1
+12-29 21:00:08.354 19860 19860 I EditorBench: commit cursor=108 length=9
+12-29 21:00:08.361 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:09.566 19860 19860 I EditorBench: commit cursor=117 length=1
+12-29 21:00:09.570 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:09.725 19860 19860 I EditorBench: before request=20 returned=20
+12-29 21:00:09.974 19860 19860 I EditorBench: before request=1 returned=1
+12-29 21:00:09.979 19860 19860 I EditorBench: commit cursor=117 length=2
+12-29 21:00:09.986 19860 19860 I EditorBench: before request=20 returned=20
