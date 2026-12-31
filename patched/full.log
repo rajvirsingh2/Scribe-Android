@@ -1,0 +1,11 @@
+12-30 17:46:45.922 11117 11117 I EditorBench: draft=100
+12-30 17:46:46.543 11117 11117 I EditorBench: before request=1 returned=1
+12-30 17:46:50.002 11117 11117 I EditorBench: commit cursor=95 length=1
+12-30 17:46:50.018 11117 11117 I EditorBench: before request=20 returned=20
+12-30 17:46:50.173 11117 11117 I EditorBench: before request=20 returned=20
+12-30 17:46:50.389 11117 11117 I EditorBench: before request=20 returned=20
+12-30 17:46:50.391 11117 11117 I EditorBench: before request=2 returned=2
+12-30 17:46:50.392 11117 11117 I EditorBench: bounded=20 returned=20 offset=76 selection=20
+12-30 17:46:50.394 11117 11117 I EditorBench: commit cursor=96 length=1
+12-30 17:46:50.397 11117 11117 I EditorBench: bounded=20 returned=20 offset=76 selection=20
+12-30 17:46:50.399 11117 11117 I EditorBench: before request=2 returned=2
